@@ -1,0 +1,53 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Soft, warm palette */
+  --cream: #FBF6F1;
+  --cream-2: #F5EDE6;
+  --paper: #FFFDFB;
+  --rose: #D9A8A0;
+  --rose-deep: #C08B82;
+  --rose-dim: rgba(217, 168, 160, 0.16);
+  --sage: #A8B5A0;
+  --sage-dim: rgba(168, 181, 160, 0.16);
+  --clay: #C9A98A;
+
+  --border: rgba(60, 40, 35, 0.08);
+  --border-hover: rgba(60, 40, 35, 0.16);
+
+  --ink: #3A2E2A;
+  --ink-soft: #7A6A63;
+  --ink-faint: #B3A39C;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  --radius-sm: 8px;
+  --radius: 16px;
+  --radius-lg: 24px;
+  --shadow: 0 8px 32px rgba(60, 40, 35, 0.08);
+  --shadow-card: 0 2px 14px rgba(60, 40, 35, 0.06);
+  --shadow-lift: 0 16px 40px rgba(60, 40, 35, 0.14);
+}
+
+html { font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button { font-family: var(--font-body); cursor: pointer; }
+input, textarea, select { font-family: var(--font-body); }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--rose); border-radius: 3px; opacity: 0.5; }
